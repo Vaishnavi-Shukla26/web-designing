@@ -1,0 +1,103 @@
+[15:22, 31/12/2026] +91 91610 37992: * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #1f2430;
+    background: #ffffff;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: #fbf6e3;
+    border: 2px solid #b9d3ee;
+    border-radius: 16px;
+    overflow: hidden;
+    padding-bottom: 20px;
+}
+
+header {
+    background: #173f91;
+    color: #ffffff;
+    font-family: Georgia, serif;
+    font-size: 26px;
+    font-weight: bold;
+    padding: 14px 24px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    text-align: center;
+    margin: 12px 0 20px;
+}
+
+
+/* short line under the heading */
+
+h1::after {
+    content: "";
+    display: block;
+    width: 90px;
+    height: 3px;
+    background: #7a5230;
+    margin: 8px auto 0;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+    padding: 0 20px;
+}
+
+.card {
+    flex: 1 1 220px;
+    max-width: 280px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+    padding: 18px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 130px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.card h3,
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.card p {
+    margin-bottom: 10px;
+}
+
+button {
+    width: 100%;
+    background: #f26a1b;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 11px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #d65609;\
+}
+
+
